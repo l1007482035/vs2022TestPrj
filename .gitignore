@@ -1,0 +1,9 @@
+*.db
+*.user
+OpenSource/spdlog-1.17.0/build/.vs/
+OpenSource/spdlog-1.17.0/build/CMakeFiles/
+*.obj
+*.log
+*.tlog
+*.recipe
+OpenSource/spdlog-1.17.0/logos/jetbrains-variant-4.svg

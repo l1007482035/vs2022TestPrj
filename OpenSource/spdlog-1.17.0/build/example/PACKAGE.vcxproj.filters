@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="E:\MyProject\vs2022TestPrj\OpenSource\spdlog-1.17.0\build\CMakeFiles\bccfffc2567dec931fc6f9808f2c0c80\PACKAGE_force.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{7CE37FEA-E452-3944-8C15-164ECC7D6927}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
