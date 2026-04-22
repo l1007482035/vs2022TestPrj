@@ -1,18 +1,6 @@
 ﻿#include "pch.h"
 #include "CCommfun.h"
 
-
-
-CCommfun::CCommfun()
-{
-
-}
-
-CCommfun::~CCommfun()
-{
-
-}
-
 std::string CCommfun::GetDefaultPath()
 {
 	char buffer[MAX_PATH];

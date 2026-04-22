@@ -11,8 +11,8 @@
 class CCOMMFUN_API CCommfun
 {
 public:
-	CCommfun();
-	~CCommfun();
+	CCommfun() = default;
+	~CCommfun() = default;
 public:
 	static std::string GetDefaultPath();
 	static void ReplaceStr(std::string& sStr, const std::string sFrom,const std::string sTo);

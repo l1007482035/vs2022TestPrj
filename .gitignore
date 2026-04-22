@@ -7,3 +7,5 @@ OpenSource/spdlog-1.17.0/build/CMakeFiles/
 *.tlog
 *.recipe
 OpenSource/spdlog-1.17.0/logos/jetbrains-variant-4.svg
+/.vs
+/x64
